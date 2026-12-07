@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz App</title>
+<style>
+body {
+  background: linear-gradient(135deg,#101b35,#466b99);
+  font-family: Arial;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.box {
+  background: #263e60;
+  padding: 30px;
+  border-radius: 20px;
+  width: 450px;
+}
+button {
+  padding: 14px;
+  margin: 8px 0;
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  background: #405d82;
+  color: white;
+  font-size: 16px;
+}
+button:hover { background: #ffc83d; color: black; }
+#retry { background: #ffc83d; color: black; }
+#progress {
+  height: 7px;
+  background: #ffc83d;
+  width: 0%;
+  margin-bottom: 20px;
+}
+</style>
+</head>
+
+<body>
+<div class="box">
+  <p id="number">1 / 10</p>
+  <p id="score">Score: 0</p>
+  <p>Time: <span id="time">30</span></p>
+  <div style="background:#526780">
+    <div id="progress"></div>
+  </div>
+
+  <h3 id="question"></h3>
+  <div id="options"></div>
+  <p id="message"></p>
+
+  <button id="retry" onclick="load()">Retry</button>
+  <button onclick="next()">Next</button>
+</div>
+
+<script>
+const quiz = [
+    ["HTML stands for?",["Hyper Text Markup Language","High Text Machine","Home Tool Markup","Hyper Transfer"],0],
+ ["Which language styles websites?",["Python","CSS","Java","C"],1],
+ ["CPU stands for?",["Central Processing Unit","Computer Power Unit","Control Program Unit","Central Print Unit"],0],
+ ["Which is a programming language?",["HTML","CSS","Python","HTTP"],2],
+ ["Which company developed Java?",["Google","Apple","Sun Microsystems","Microsoft"],2],
+ ["Which is used for databases?",["SQL","CSS","HTML","Photoshop"],0],
+ ["Which symbol starts a JS comment?",["##","//","**","&&"],1],
+ ["Which is a JavaScript variable keyword?",["print","echo","let","show"],2],
+ ["Which follows FIFO?",["Stack","Queue","Tree","Graph"],1],
+ ["What does URL stand for?",["Uniform Resource Locator","Universal Record Link","User Resource List","Uniform Reference Link"],0]
+
+];
+
+let i=0, score=0, time=30, timer, answered=false;
+
+function load() {
+ clearInterval(timer);
+ time=30;
+ answered=false;
+ document.getElementById("time").innerText=time;
+ document.getElementById("number").innerText=(i+1)+" / 10";
+ document.getElementById("score").innerText="Score: "+score;
+ document.getElementById("question").innerText=quiz[i][0];
+ document.getElementById("message").innerText="";
+ document.getElementById("progress").style.width=(i/10*100)+"%";
+
+ let html="";
+ quiz[i][1].forEach((op,n)=>{
+ html+=`<button onclick="check(${n})">${op}</button>`;
+ });
+ document.getElementById("options").innerHTML=html;
+
+ timer=setInterval(()=>{
+ time--;
+ document.getElementById("time").innerText=time;
+ if(time<=0){
+ clearInterval(timer);
+ answered=true;
+ document.getElementById("message").innerText="Time is up!";
+ }
+ },1000);
+}
+
+function check(n) {
+ if(answered) return;
+ answered=true;
+ clearInterval(timer);
+ if(n===quiz[i][2]){
+ score++;
+ document.getElementById("message").innerText="Correct!";
+ } else {
+ document.getElementById("message").innerText="Wrong answer!";
+ }
+ document.getElementById("score").innerText="Score: "+score;
+}
+
+function next() {
+ if(!answered) return;
+ i++;
+ if(i<quiz.length) load();
+ else {
+ clearInterval(timer);
+ document.querySelector(".box").innerHTML=
+ `<h2>Quiz Completed!</h2>
+ <h3>Your Score: ${score}/10</h3>
+ <button onclick="location.reload()">Play Again</button>`;
+ }
+}
+
+load();
+</script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+body {
+    background-color: gainsboro;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 45px;
+    font-weight: bold;
+    color: darkslategray;
+}
+
+h2 {
+    text-align: center;
+}
+
+nav {
+    background-color: darkseagreen;
+    padding: 20px;
+}
+
+nav a {
+    color: darkslategray;
+    margin: 30px;
+    text-decoration: none;
+}
+
+.dashboard-button {
+    width: auto;
+    margin-top: 0;
+    background-color: transparent;
+    color: darkslategray;
+    border: 1.5px solid darkslategray;
+    border-radius: 20px;
+    padding: 7px 16px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dashboard-button:hover {
+    background-color: darkslategray;
+    color: white;
+}
+
+p {
+    font-size: 18px;
+    color: darkslategray;
+}
+
+section {
+    align-items: center;
+    background-color: snow;
+    max-width: 900px;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 60px auto;
+    box-shadow: 0 3px 12px;
+}
+
+section h3 {
+    margin-bottom: 10px;
+    color: black;
+    font-size: 24px;
+}
+
+section p {
+    margin-bottom: 8px;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    text-align: left;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h3 {
+    text-align: left;
+}
+
+.about-text p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.about-image {
+    flex-shrink: 0;
+}
+
+.about-image img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.skills-container,
+.project-container {
+    display: grid;
+    margin-top: 25px;
+}
+
+.skills-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-box,
+.project-box {
+    background-color: gainsboro;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px;
+}
+
+.skill-box summary {
+    font-size: 22px;
+    font-weight: bold;
+    color: darkslategray;
+    cursor: pointer;
+    list-style: none;
+    padding: 10px;
+}
+
+.skill-box summary::-webkit-details-marker {
+    display: none;
+}
+
+.skill-box summary::after {
+    content: "+";
+    float: right;
+}
+
+.skill-box details[open] summary::after {
+    content: "-";
+}
+
+.skill-list {
+    margin-top: 10px;
+}
+
+.skill-list p {
+    background-color: snow;
+    padding: 10px;
+    border-radius: 6px;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+/* Project Section */
+
+.project-box h3 {
+    font-size: 18px;
+    margin: 0 0 20px;
+    color: darkslategray;
+}
+
+.project-btn {
+    display: inline-block;
+    background-color: darkseagreen;
+    color: darkslategray;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.project-btn:hover {
+    background-color: darkslategray;
+    color: white;
+}
+
+footer {
+    background-color: darkseagreen;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+footer p {
+    color: darkslategray;
+    font-size: 15px;
+}
+
+footer a {
+    color: darkslategray;
+}
+
+.form-box {
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text h3 {
+        text-align: center;
+    }
+
+    .about-image img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .skills-container,
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        margin: 30px 15px;
+        padding: 20px;
+    }
+}

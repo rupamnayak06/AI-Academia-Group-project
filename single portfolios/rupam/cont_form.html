@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style_cont.css">
+</head>
+<body class="contact-page">
+    <header>
+        <nav class="nav_header">
+            <legend>Rupam Nayak</legend>
+            <div class="nav_head_button">
+                <button class="nav-button"><a href="index.html">About</a></button>
+                <button class="nav-button"><a href="skill.html">Skill</a></button>
+                <button class="nav-button"><a href="cont_form.html">contact</a></button>
+            </div>
+            <a href="../../landing page/index.html"><button type="button" class="nav-button dashboard-button">Dashboard</button></a>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        <img src="bg/faded smudge people bg.jpg" alt="" class="contact-bg-img" aria-hidden="true">
+        <main class="contact-container">
+            <h1 class="contact-title">CONTACT</h1>
+            <form id="cont_form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="abc123@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="Your message"></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit">Send</button>
+            </form>
+
+            <div id="thank_you" class="contact-form contact-success" hidden>
+                <p id="thank_you_msg" class="thank-you-msg"></p>
+                <div class="contact-actions">
+                    <button type="button" id="send_another" class="contact-submit">Send another</button>
+                    <a href="index.html" class="contact-submit">Back to Home</a>
+                </div>
+            </div>
+        </main>
+    </section>
+    <script src="scrpt.js"></script>
+</body>
+</html>

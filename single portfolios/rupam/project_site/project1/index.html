@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <legend>Student Result</legend>
+
+    <div class="input_container">
+        
+        <div class="input_card">
+            <label for="name">Enter Name</label>
+            <input type="text" placeholder="Enter Your Name" id="username">
+        </div>
+        <div class="input_card">
+            <label for="roll">Enter Roll</label>
+            <input type="text" placeholder="Enter Your roll" id="rollno">
+        </div>
+
+        <div class="mark_indexer">
+            <label for="sub_mark" >Enter marks obtained :</label>
+        </div>
+
+        <div class="input_card">
+            <label for="History">History</label>
+            <input type="number" placeholder="0-100" id="hist" min="0" max="100">
+        </div>
+
+        <div class="input_card">
+            <label for="Geography">Geography</label>
+            <input type="number" placeholder="0-100" id="geo">
+        </div>
+
+        <div class="input_card">
+            <label for="English">English</label>
+            <input type="number" placeholder="0-100" id="eng">
+        </div>
+
+        <div class="input_card">
+            <label for="Math">Math</label>
+            <input type="number" placeholder="0-100" id="math">
+        </div>
+
+        <div class="input_card">
+            <label for="Science">Science</label>
+            <input type="number" placeholder="0-100" id="science">
+        </div>
+
+        <div class="buttons">
+            <button onclick="result()">Calculate Result</button>
+            <button onclick="reset()">Reset</button>
+        </div>
+
+    </div>
+    
+    <div id="resultContainer" class="result-container hidden">
+            <h2>Result Summary</h2>
+            <div id="resultOutput"></div>
+        </div>
+
+
+</body>
+
+    <script src="logic.js"></script>
+
+</html>

@@ -1,0 +1,249 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F0E8;
+    color: #263746;
+}
+
+/* HEADER */
+
+header {
+    background-color: #263746;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #A8C3BC;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #A8C3BC;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    text-decoration: none;
+    color: #263746;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.dashboard-button {
+    background-color: transparent;
+    color: #263746;
+    border: 1.5px solid #263746;
+    border-radius: 20px;
+    padding: 7px 16px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dashboard-button:hover {
+    background-color: #263746;
+    color: white;
+}
+
+/* SECTIONS */
+
+section {
+    width: 85%;
+    margin: 45px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.13);
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* ABOUT */
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    line-height: 1.8;
+}
+
+.about-content img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #A8C3BC;
+}
+
+/* SKILLS */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.skill-box {
+    background-color: #D9E5E0;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.skill-heading {
+    width: 100%;
+    border: none;
+    background: none;
+    font-size: 21px;
+    font-weight: bold;
+    color: #263746;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+}
+
+.skill-list {
+    display: none;
+    margin-top: 20px;
+}
+
+.skill-list.active {
+    display: block;
+}
+
+.skill-list p {
+    background-color: white;
+    padding: 12px;
+    margin: 10px 0;
+    text-align: center;
+    border-radius: 7px;
+}
+
+/* PROJECTS */
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #D9E5E0;
+    padding: 28px 15px;
+    text-align: center;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+}
+
+.project-card p {
+    margin: 15px 0;
+}
+
+.project-card a {
+    display: inline-block;
+    background-color: #263746;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.project-card a:hover {
+    background-color: #58776F;
+}
+
+/* CONTACT */
+
+form {
+    max-width: 600px;
+    margin: auto;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #A8C3BC;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+form button {
+    background-color: #263746;
+    color: white;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #58776F;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #263746;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        width: 93%;
+        padding: 25px;
+    }
+
+    .about-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .skills-container,
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+}

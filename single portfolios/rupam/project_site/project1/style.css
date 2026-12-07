@@ -1,0 +1,65 @@
+body{
+    background-color: aliceblue;
+}
+
+legend{
+    text-align: center;
+    margin: 12px 12px;
+    font-size: 55px;
+}
+
+.input_card{
+    border: 1px solid #000000;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+input{
+    border-radius: 4px;
+    border: 1.3px solid;
+}
+.buttons{
+    display: flex;
+    justify-content: flex-end;
+    gap: 17px;
+    /* margin-top: 0px; */
+    padding-bottom: 10px;
+}
+
+.input_container{
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 500px;
+    /* the 2 line below align whole card to center  */
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.mark_indexer{
+    margin-bottom: 10px;
+}
+.final{
+    font-size: 25px;
+}
+.hidden{
+    display: none;
+}
+.result-container{
+    text-align: center;
+    margin-top: 20px;
+    font-style: oblique;
+    border: 1.7px solid #000000;
+    border-radius: 9px;
+}
+h2{
+    margin-top: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
