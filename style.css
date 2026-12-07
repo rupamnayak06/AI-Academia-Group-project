@@ -94,9 +94,6 @@ footer::before { content: "";
     align-items: center;
     text-align: center;
 }
-.qr-tag{
-    /* margin-bottom: 8px; */
-}
 .qr{
     padding: 0px;
     width: 100px;
