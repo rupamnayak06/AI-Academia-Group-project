@@ -9,6 +9,9 @@
 
 body { font-family: sans-serif; 
     background: var(--light); 
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 a{
@@ -16,8 +19,9 @@ a{
      color: black;
 }
 
-main { max-width: 900px; margin: 
-    auto; padding: var(--gap); 
+main { width: 100%;
+    max-width: 900px; margin: 
+    0 auto 20px; padding: var(--gap); 
     display: grid; 
     gap: var(--gap); 
 }
@@ -39,7 +43,8 @@ main { max-width: 900px; margin:
 }
 
 footer { position: relative; 
-    margin-top: 20px; 
+    margin-top: auto; 
+    width: 100%;
     padding: var(--gap); 
     background: var(--dark); 
     color: #fff; 
@@ -73,7 +78,7 @@ footer::before { content: "";
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
   max-width: 1000px;   /* widen the container from what you have now */
-  margin: 0 auto;
+  margin: 0 auto 20px;
 }
 
 /* .card {
@@ -81,6 +86,22 @@ footer::before { content: "";
   align-items: center;
   gap: 16px;
 } */
+
+.QR{
+    display: flex;
+    /* flex-direction: column; */
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+}
+.qr-tag{
+    /* margin-bottom: 8px; */
+}
+.qr{
+    padding: 0px;
+    width: 100px;
+    height: 100px;
+}
 
 /* single column on phones and small screens */
 @media (max-width: 700px) {
