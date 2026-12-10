@@ -1,0 +1,47 @@
+.portfolio-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #7863bd;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 20px;
+}
+
+.portfolio-btn:hover {
+    background-color: #292943;
+}
+button {
+    height: 58px;
+    border: none;
+    border-radius: 12px;
+    background: #e9e5f5;
+    color: #25213b;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #cfc6e8;
+}
+
+.operator {
+    background: #b49ae8;
+}
+
+.clear {
+    background: #ff9999;
+}
+
+.delete {
+    background: #ffc477;
+}
+
+.equal {
+    background: #79d6b0;
+}
+
+button:active {
+    transform: scale(0.95);
+}
