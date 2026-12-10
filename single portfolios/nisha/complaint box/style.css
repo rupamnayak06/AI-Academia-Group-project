@@ -12,7 +12,29 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    padding: 20px;
+    padding: 70px 20px 20px;
+}
+
+.home-btn {
+    position: fixed;
+    top: 18px;
+    left: 18px;
+    z-index: 1000;
+    display: inline-block;
+    padding: 9px 18px;
+    background: #345c91;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.home-btn:hover {
+    background: #24436d;
+    transform: translateY(-1px);
 }
 
 .container {

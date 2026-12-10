@@ -10,6 +10,32 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    margin: 0;
+    padding: 70px 16px 24px;
+}
+
+.home-btn {
+    position: fixed;
+    top: 18px;
+    left: 18px;
+    z-index: 1000;
+    display: inline-block;
+    padding: 9px 18px;
+    background: darkseagreen;
+    color: darkslategray;
+    border: 1.5px solid darkslategray;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.home-btn:hover {
+    background: darkslategray;
+    color: #ffffff;
+    transform: translateY(-1px);
 }
 
 .calculator {

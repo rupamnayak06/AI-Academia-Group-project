@@ -153,13 +153,38 @@ footer {
     width: 30%;
 }
 
+.home-btn {
+    position: fixed;
+    top: 18px;
+    left: 18px;
+    z-index: 1000;
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: skyblue;
+    color: navy;
+    border: 1.5px solid navy;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.home-btn:hover {
+    background-color: navy;
+    color: white;
+    transform: translateY(-1px);
+}
+
 #contactForm {
     width: 400px;
-    margin: 50px auto;
+    max-width: calc(100% - 32px);
+    margin: 80px auto 50px;
     padding: 30px;
     background-color: white;
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
 }
 
 #contactForm label {

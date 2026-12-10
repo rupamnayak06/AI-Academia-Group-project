@@ -1,18 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
-</html>
-
-<!DOCTYPE html>
-<html>
-<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Quiz App</title>
 <style>
 body {
@@ -22,13 +12,40 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  min-height: 100vh;
+  margin: 0;
+  padding: 70px 16px 24px;
+  box-sizing: border-box;
+}
+.home-btn {
+  position: fixed;
+  top: 18px;
+  left: 18px;
+  z-index: 1000;
+  display: inline-block;
+  padding: 9px 18px;
+  background: #263e60;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 20px;
+  border: 1.5px solid #ffc83d;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+.home-btn:hover {
+  background: #ffc83d;
+  color: #101b35;
+  transform: translateY(-1px);
 }
 .box {
   background: #263e60;
   padding: 30px;
   border-radius: 20px;
   width: 450px;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 button {
   padding: 14px;
@@ -53,6 +70,7 @@ button:hover { background: #ffc83d; color: black; }
 </head>
 
 <body>
+<a href="../index.html" class="home-btn">← Home</a>
 <div class="box">
   <p id="number">1 / 10</p>
   <p id="score">Score: 0</p>
@@ -142,6 +160,6 @@ function next() {
 
 load();
 </script>
+
 </body>
 </html>
-    <a href="file:///Users/nishasingh/Desktop/nisha%20ai%20portfolio%20/index.html" class="home-btn">← Home</a>

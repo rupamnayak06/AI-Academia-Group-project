@@ -6,12 +6,35 @@
 }
 
 body {
-    height: 100vh;
+    min-height: 100vh;
+    padding: 70px 16px 24px;
     display: flex;
     justify-content: center;
     align-items: center;
     background: #eee9ff;
     font-family: Arial, sans-serif;
+}
+
+.home-btn {
+    position: fixed;
+    top: 18px;
+    left: 18px;
+    z-index: 1000;
+    display: inline-block;
+    padding: 9px 18px;
+    background: #25213b;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.home-btn:hover {
+    background: #7863bd;
+    transform: translateY(-1px);
 }
 
 .calculator {

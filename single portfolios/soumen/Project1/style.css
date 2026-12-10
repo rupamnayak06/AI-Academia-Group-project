@@ -5,13 +5,36 @@
 
 body {
     margin: 0;
-    padding: 30px;
+    padding: 70px 20px 30px;
     font-family: Arial, sans-serif;
     background-color: #eaf4ff;
 }
 
+.home-btn {
+    position: fixed;
+    top: 18px;
+    left: 18px;
+    z-index: 1000;
+    display: inline-block;
+    padding: 9px 18px;
+    background-color: #1769aa;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.home-btn:hover {
+    background-color: #0f4f82;
+    transform: translateY(-1px);
+}
+
 .container {
-    width: 450px;
+    width: 100%;
+    max-width: 450px;
     margin: auto;
 }
 
